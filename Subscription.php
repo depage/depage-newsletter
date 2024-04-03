@@ -139,6 +139,10 @@ abstract class Subscription
             ];
             $form->clearSession();
 
+            if (trim($values['email']) == '') {
+                return $form;
+            }
+
             $validation = $this->subscribe(
                 $values['email'],
                 $values['firstname'],
