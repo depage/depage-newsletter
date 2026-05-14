@@ -28,7 +28,7 @@ class Unsubscribe extends \Depage\HtmlForm\HtmlForm
      *
      * @return void
      **/
-    public function addChildElements()
+    public function addChildElements(): void
     {
         $this->addHtml("<p>" . _("Please fill in your email to unsubscribe from out newsletter:") . "</p>");
         $this->addEmail("email", [

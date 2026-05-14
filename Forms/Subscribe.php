@@ -28,7 +28,7 @@ class Subscribe extends \Depage\HtmlForm\HtmlForm
      *
      * @return void
      **/
-    public function addChildElements()
+    public function addChildElements(): void
     {
         $this->addHtml("<p>" . _("Subscribe to our newsletter using the following form:") . "</p>");
 
